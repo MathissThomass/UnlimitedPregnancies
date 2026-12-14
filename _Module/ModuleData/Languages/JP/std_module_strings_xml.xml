@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+    <tags>
+        <tag language="日本語"/>
+    </tags>
+    <strings>
+        <string id="UP_group_general" text="全般" />
+        <string id="UP_enabled" text="MODを有効化" />
+        <string id="UP_hint_enabled" text="すべての氏族で、氏族の規模と子供の数による妊娠制限をなくします。確率に影響するのは母親の年齢とVirileパークのみです。無効時はゲーム標準のルールが適用され、以下の項目は無視されます。" />
+        <string id="UP_group_clan" text="氏族の規模" />
+        <string id="UP_group_mother" text="母親ごとの子供" />
+        <string id="UP_group_age" text="年齢別の出生力" />
+        <string id="UP_group_maternal" text="出産時の母親の死亡" />
+        <string id="UP_group_child" text="子供の死亡" />
+        <string id="UP_group_battle" text="戦闘での死亡" />
+        <string id="UP_target_disabled" text="無効" />
+        <string id="UP_target_player" text="プレイヤーの氏族" />
+        <string id="UP_target_ai" text="AIの氏族" />
+        <string id="UP_target_all" text="すべての氏族" />
+        <string id="UP_applies_to" text="適用対象" />
+        <string id="UP_hint_clan" text="氏族がランクの上限を超えると出生力が下がりますが、最低値は下回りません。" />
+        <string id="UP_hint_mother" text="子供が一人いるごとに、最低値まで出生力が下がります。" />
+        <string id="UP_hint_age" text="標準の年齢曲線を置き換えます。最大の出生力の後、45歳まで低下します。" />
+        <string id="UP_hint_maternal" text="出産時の死亡リスクを置き換えます。35歳以降と出産を重ねるごとに上昇します。" />
+        <string id="UP_hint_child" text="幼い子供の年間死亡リスクです。ランクの上限を超えた氏族では高くなります。" />
+        <string id="UP_hint_battle" text="氏族がランクの上限を超えると、戦闘不能になった一員が死亡しやすくなります。" />
+        <string id="UP_min_fertility" text="最低出生力（%）" />
+        <string id="UP_risk_per_member" text="上限超過の1人ごとの追加リスク（%）" />
+        <string id="UP_loss_per_child" text="子供1人ごとの出生力低下（%）" />
+        <string id="UP_decline_age" text="低下が始まる年齢" />
+        <string id="UP_fertility_35" text="35歳の出生力（%）" />
+        <string id="UP_fertility_45" text="45歳の出生力（%）" />
+        <string id="UP_base_risk" text="基本リスク（%）" />
+        <string id="UP_risk_per_year" text="35歳以降の1年ごとの追加リスク（%）" />
+        <string id="UP_risk_per_birth" text="過去の出産ごとの追加リスク（%）" />
+        <string id="UP_yearly_risk" text="年間リスク（%）" />
+        <string id="UP_child_max_age" text="対象の最高年齢" />
+        <string id="UP_max_added_risk" text="追加リスクの上限（%）" />
+    </strings>
+</base>

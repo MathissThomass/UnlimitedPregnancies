@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+    <tags>
+        <tag language="Türkçe"/>
+    </tags>
+    <strings>
+        <string id="UP_group_general" text="Genel" />
+        <string id="UP_enabled" text="Modu etkinleştir" />
+        <string id="UP_hint_enabled" text="Tüm klanlarda klan büyüklüğüne ve çocuk sayısına bağlı hamilelik sınırlarını kaldırır. Şansı yalnızca annenin yaşı ve Virile avantajı etkiler. Devre dışıyken oyunun kuralları geçerlidir ve aşağıdaki seçenekler yok sayılır." />
+        <string id="UP_group_clan" text="Klan büyüklüğü" />
+        <string id="UP_group_mother" text="Anne başına çocuk" />
+        <string id="UP_group_age" text="Yaşa göre doğurganlık" />
+        <string id="UP_group_maternal" text="Doğumda anne ölümü" />
+        <string id="UP_group_child" text="Çocuk ölümü" />
+        <string id="UP_group_battle" text="Savaşta ölüm" />
+        <string id="UP_target_disabled" text="Devre dışı" />
+        <string id="UP_target_player" text="Oyuncu klanı" />
+        <string id="UP_target_ai" text="Yapay zekâ klanları" />
+        <string id="UP_target_all" text="Tüm klanlar" />
+        <string id="UP_applies_to" text="Uygulanacak" />
+        <string id="UP_hint_clan" text="Klan, seviye sınırını aştığında doğurganlık düşer, ancak asla minimumun altına inmez." />
+        <string id="UP_hint_mother" text="Önceki her çocuk, minimuma kadar doğurganlığı azaltır." />
+        <string id="UP_hint_age" text="Varsayılan yaş eğrisinin yerini alır: tam doğurganlık, ardından 45 yaşa kadar düşüş." />
+        <string id="UP_hint_maternal" text="Doğumda ölüm riskinin yerini alır. 35 yaşından sonra ve her önceki doğumla artar." />
+        <string id="UP_hint_child" text="Küçük çocukların yıllık ölüm riski, seviye sınırını aşan klanlarda daha yüksektir." />
+        <string id="UP_hint_battle" text="Klan seviye sınırını aştığında, bayıltılan üyeler daha sık ölür." />
+        <string id="UP_min_fertility" text="Minimum doğurganlık (%)" />
+        <string id="UP_risk_per_member" text="Sınırın üstündeki üye başına ek risk (%)" />
+        <string id="UP_loss_per_child" text="Çocuk başına doğurganlık kaybı (%)" />
+        <string id="UP_decline_age" text="Düşüşün başladığı yaş" />
+        <string id="UP_fertility_35" text="35 yaşında doğurganlık (%)" />
+        <string id="UP_fertility_45" text="45 yaşında doğurganlık (%)" />
+        <string id="UP_base_risk" text="Temel risk (%)" />
+        <string id="UP_risk_per_year" text="35 sonrası her yıl için ek risk (%)" />
+        <string id="UP_risk_per_birth" text="Önceki doğum başına ek risk (%)" />
+        <string id="UP_yearly_risk" text="Yıllık risk (%)" />
+        <string id="UP_child_max_age" text="Etkilenen en yüksek yaş" />
+        <string id="UP_max_added_risk" text="En yüksek ek risk (%)" />
+    </strings>
+</base>

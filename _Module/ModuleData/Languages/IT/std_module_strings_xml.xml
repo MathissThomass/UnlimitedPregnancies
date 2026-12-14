@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+    <tags>
+        <tag language="Italiano"/>
+    </tags>
+    <strings>
+        <string id="UP_group_general" text="Generale" />
+        <string id="UP_enabled" text="Attiva mod" />
+        <string id="UP_hint_enabled" text="Rimuove per tutti i clan i limiti di gravidanza legati alla dimensione del clan e al numero di figli. Solo l’età della madre e il vantaggio Virile influiscono sulla probabilità. Se disattivato, valgono le regole del gioco e le opzioni sottostanti sono ignorate." />
+        <string id="UP_group_clan" text="Dimensione del clan" />
+        <string id="UP_group_mother" text="Figli per madre" />
+        <string id="UP_group_age" text="Fertilità per età" />
+        <string id="UP_group_maternal" text="Mortalità materna" />
+        <string id="UP_group_child" text="Mortalità infantile" />
+        <string id="UP_group_battle" text="Mortalità in battaglia" />
+        <string id="UP_target_disabled" text="Disattivato" />
+        <string id="UP_target_player" text="Clan del giocatore" />
+        <string id="UP_target_ai" text="Clan dell’IA" />
+        <string id="UP_target_all" text="Tutti i clan" />
+        <string id="UP_applies_to" text="Si applica a" />
+        <string id="UP_hint_clan" text="La fertilità cala quando il clan supera il limite del suo livello, mai sotto il minimo." />
+        <string id="UP_hint_mother" text="Ogni figlio precedente riduce la fertilità, fino al minimo." />
+        <string id="UP_hint_age" text="Sostituisce la curva d’età predefinita: piena fertilità, poi declino fino a 45 anni." />
+        <string id="UP_hint_maternal" text="Sostituisce il rischio di morte durante il parto. Aumenta dopo i 35 anni e a ogni parto precedente." />
+        <string id="UP_hint_child" text="Rischio annuale di morte per i bambini piccoli, maggiore nei clan oltre il limite del loro livello." />
+        <string id="UP_hint_battle" text="I membri messi fuori combattimento muoiono più spesso quando il clan supera il limite del suo livello." />
+        <string id="UP_min_fertility" text="Fertilità minima (%)" />
+        <string id="UP_risk_per_member" text="Rischio aggiunto per membro oltre il limite (%)" />
+        <string id="UP_loss_per_child" text="Fertilità persa per figlio (%)" />
+        <string id="UP_decline_age" text="Età di inizio del declino" />
+        <string id="UP_fertility_35" text="Fertilità a 35 anni (%)" />
+        <string id="UP_fertility_45" text="Fertilità a 45 anni (%)" />
+        <string id="UP_base_risk" text="Rischio base (%)" />
+        <string id="UP_risk_per_year" text="Rischio aggiunto per anno dopo i 35 (%)" />
+        <string id="UP_risk_per_birth" text="Rischio aggiunto per parto precedente (%)" />
+        <string id="UP_yearly_risk" text="Rischio annuale (%)" />
+        <string id="UP_child_max_age" text="Età massima interessata" />
+        <string id="UP_max_added_risk" text="Rischio aggiunto massimo (%)" />
+    </strings>
+</base>

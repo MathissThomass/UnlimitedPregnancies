@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+    <tags>
+        <tag language="Polski"/>
+    </tags>
+    <strings>
+        <string id="UP_group_general" text="Ogólne" />
+        <string id="UP_enabled" text="Włącz mod" />
+        <string id="UP_hint_enabled" text="Usuwa we wszystkich klanach limity ciąż zależne od wielkości klanu i liczby dzieci. Na szansę wpływają tylko wiek matki i atut Virile. Po wyłączeniu obowiązują zasady gry, a poniższe opcje są ignorowane." />
+        <string id="UP_group_clan" text="Wielkość klanu" />
+        <string id="UP_group_mother" text="Dzieci na matkę" />
+        <string id="UP_group_age" text="Płodność według wieku" />
+        <string id="UP_group_maternal" text="Śmiertelność przy porodzie" />
+        <string id="UP_group_child" text="Śmiertelność dzieci" />
+        <string id="UP_group_battle" text="Śmiertelność w bitwie" />
+        <string id="UP_target_disabled" text="Wyłączone" />
+        <string id="UP_target_player" text="Klan gracza" />
+        <string id="UP_target_ai" text="Klany SI" />
+        <string id="UP_target_all" text="Wszystkie klany" />
+        <string id="UP_applies_to" text="Dotyczy" />
+        <string id="UP_hint_clan" text="Płodność spada, gdy klan przekracza limit swojego poziomu, ale nigdy poniżej minimum." />
+        <string id="UP_hint_mother" text="Każde wcześniejsze dziecko obniża płodność, aż do minimum." />
+        <string id="UP_hint_age" text="Zastępuje domyślną krzywą wieku: pełna płodność, potem spadek do 45. roku życia." />
+        <string id="UP_hint_maternal" text="Zastępuje ryzyko śmierci przy porodzie. Rośnie po 35. roku życia i z każdym wcześniejszym porodem." />
+        <string id="UP_hint_child" text="Roczne ryzyko śmierci małych dzieci, wyższe w klanach powyżej limitu poziomu." />
+        <string id="UP_hint_battle" text="Powaleni członkowie częściej giną, gdy klan przekracza limit swojego poziomu." />
+        <string id="UP_min_fertility" text="Minimalna płodność (%)" />
+        <string id="UP_risk_per_member" text="Dodatkowe ryzyko za członka ponad limit (%)" />
+        <string id="UP_loss_per_child" text="Utrata płodności za dziecko (%)" />
+        <string id="UP_decline_age" text="Wiek rozpoczęcia spadku" />
+        <string id="UP_fertility_35" text="Płodność w wieku 35 lat (%)" />
+        <string id="UP_fertility_45" text="Płodność w wieku 45 lat (%)" />
+        <string id="UP_base_risk" text="Ryzyko podstawowe (%)" />
+        <string id="UP_risk_per_year" text="Dodatkowe ryzyko za rok po 35. (%)" />
+        <string id="UP_risk_per_birth" text="Dodatkowe ryzyko za wcześniejszy poród (%)" />
+        <string id="UP_yearly_risk" text="Roczne ryzyko (%)" />
+        <string id="UP_child_max_age" text="Maksymalny objęty wiek" />
+        <string id="UP_max_added_risk" text="Maksymalne dodatkowe ryzyko (%)" />
+    </strings>
+</base>

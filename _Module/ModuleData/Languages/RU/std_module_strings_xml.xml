@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+    <tags>
+        <tag language="Русский"/>
+    </tags>
+    <strings>
+        <string id="UP_group_general" text="Общие" />
+        <string id="UP_enabled" text="Включить мод" />
+        <string id="UP_hint_enabled" text="Убирает во всех кланах ограничения беременности из-за размера клана и числа детей. На шанс влияют только возраст матери и перк Virile. При отключении действуют правила игры, а параметры ниже игнорируются." />
+        <string id="UP_group_clan" text="Размер клана" />
+        <string id="UP_group_mother" text="Дети у матери" />
+        <string id="UP_group_age" text="Фертильность по возрасту" />
+        <string id="UP_group_maternal" text="Материнская смертность" />
+        <string id="UP_group_child" text="Детская смертность" />
+        <string id="UP_group_battle" text="Смертность в бою" />
+        <string id="UP_target_disabled" text="Отключено" />
+        <string id="UP_target_player" text="Клан игрока" />
+        <string id="UP_target_ai" text="Кланы ИИ" />
+        <string id="UP_target_all" text="Все кланы" />
+        <string id="UP_applies_to" text="Применяется к" />
+        <string id="UP_hint_clan" text="Фертильность падает, когда клан превышает лимит своего уровня, но не ниже минимума." />
+        <string id="UP_hint_mother" text="Каждый предыдущий ребёнок снижает фертильность вплоть до минимума." />
+        <string id="UP_hint_age" text="Заменяет стандартную возрастную кривую: полная фертильность, затем спад до 45 лет." />
+        <string id="UP_hint_maternal" text="Заменяет риск смерти при родах. Он растёт после 35 лет и с каждыми предыдущими родами." />
+        <string id="UP_hint_child" text="Ежегодный риск смерти маленьких детей, выше в кланах сверх лимита уровня." />
+        <string id="UP_hint_battle" text="Выбывшие из боя члены клана чаще умирают, когда клан превышает лимит своего уровня." />
+        <string id="UP_min_fertility" text="Минимальная фертильность (%)" />
+        <string id="UP_risk_per_member" text="Доп. риск за каждого сверх лимита (%)" />
+        <string id="UP_loss_per_child" text="Потеря фертильности за ребёнка (%)" />
+        <string id="UP_decline_age" text="Возраст начала спада" />
+        <string id="UP_fertility_35" text="Фертильность в 35 лет (%)" />
+        <string id="UP_fertility_45" text="Фертильность в 45 лет (%)" />
+        <string id="UP_base_risk" text="Базовый риск (%)" />
+        <string id="UP_risk_per_year" text="Доп. риск за год после 35 (%)" />
+        <string id="UP_risk_per_birth" text="Доп. риск за предыдущие роды (%)" />
+        <string id="UP_yearly_risk" text="Ежегодный риск (%)" />
+        <string id="UP_child_max_age" text="Максимальный возраст" />
+        <string id="UP_max_added_risk" text="Максимальный доп. риск (%)" />
+    </strings>
+</base>

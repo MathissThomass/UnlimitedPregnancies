@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+    <tags>
+        <tag language="繁體中文"/>
+    </tags>
+    <strings>
+        <string id="UP_group_general" text="一般" />
+        <string id="UP_enabled" text="啟用模組" />
+        <string id="UP_hint_enabled" text="取消所有家族中與家族規模和子女數量相關的懷孕限制。僅母親年齡和Virile特技影響懷孕機率。停用後使用遊戲預設規則，下方選項將被忽略。" />
+        <string id="UP_group_clan" text="家族規模" />
+        <string id="UP_group_mother" text="每位母親的子女" />
+        <string id="UP_group_age" text="依年齡的生育力" />
+        <string id="UP_group_maternal" text="產婦死亡" />
+        <string id="UP_group_child" text="兒童死亡" />
+        <string id="UP_group_battle" text="戰鬥死亡" />
+        <string id="UP_target_disabled" text="停用" />
+        <string id="UP_target_player" text="玩家家族" />
+        <string id="UP_target_ai" text="AI家族" />
+        <string id="UP_target_all" text="所有家族" />
+        <string id="UP_applies_to" text="適用於" />
+        <string id="UP_hint_clan" text="家族超過等級上限時生育力下降，但不會低於最低值。" />
+        <string id="UP_hint_mother" text="每個已有子女都會降低生育力，直至最低值。" />
+        <string id="UP_hint_age" text="取代預設年齡曲線：先是完全生育力，之後下降直至45歲。" />
+        <string id="UP_hint_maternal" text="取代分娩死亡風險。35歲後及每次過往分娩都會提高風險。" />
+        <string id="UP_hint_child" text="幼兒的年度死亡風險，超過等級上限的家族更高。" />
+        <string id="UP_hint_battle" text="家族超過等級上限時，被擊倒的成員更容易死亡。" />
+        <string id="UP_min_fertility" text="最低生育力（%）" />
+        <string id="UP_risk_per_member" text="超出上限每人增加的風險（%）" />
+        <string id="UP_loss_per_child" text="每個子女減少的生育力（%）" />
+        <string id="UP_decline_age" text="開始下降的年齡" />
+        <string id="UP_fertility_35" text="35歲時的生育力（%）" />
+        <string id="UP_fertility_45" text="45歲時的生育力（%）" />
+        <string id="UP_base_risk" text="基礎風險（%）" />
+        <string id="UP_risk_per_year" text="35歲後每年增加的風險（%）" />
+        <string id="UP_risk_per_birth" text="每次過往分娩增加的風險（%）" />
+        <string id="UP_yearly_risk" text="年度風險（%）" />
+        <string id="UP_child_max_age" text="受影響的最大年齡" />
+        <string id="UP_max_added_risk" text="最大附加風險（%）" />
+    </strings>
+</base>

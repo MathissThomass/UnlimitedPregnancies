@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+    <tags>
+        <tag language="Português (BR)"/>
+    </tags>
+    <strings>
+        <string id="UP_group_general" text="Geral" />
+        <string id="UP_enabled" text="Ativar mod" />
+        <string id="UP_hint_enabled" text="Remove os limites de gravidez ligados ao tamanho do clã e ao número de filhos, para todos os clãs. Apenas a idade da mãe e a vantagem Viril afetam a chance. Desativado, valem as regras do jogo e as opções abaixo são ignoradas." />
+        <string id="UP_group_clan" text="Tamanho do clã" />
+        <string id="UP_group_mother" text="Filhos por mãe" />
+        <string id="UP_group_age" text="Fertilidade por idade" />
+        <string id="UP_group_maternal" text="Mortalidade materna" />
+        <string id="UP_group_child" text="Mortalidade infantil" />
+        <string id="UP_group_battle" text="Mortalidade em batalha" />
+        <string id="UP_target_disabled" text="Desativado" />
+        <string id="UP_target_player" text="Clã do jogador" />
+        <string id="UP_target_ai" text="Clãs da IA" />
+        <string id="UP_target_all" text="Todos os clãs" />
+        <string id="UP_applies_to" text="Aplica-se a" />
+        <string id="UP_hint_clan" text="A fertilidade cai quando o clã ultrapassa o limite do seu nível, sem ficar abaixo do mínimo." />
+        <string id="UP_hint_mother" text="Cada filho anterior reduz a fertilidade, até o mínimo." />
+        <string id="UP_hint_age" text="Substitui a curva de idade padrão: fertilidade plena e depois declínio até os 45 anos." />
+        <string id="UP_hint_maternal" text="Substitui o risco de morte no parto. Aumenta após os 35 anos e a cada parto anterior." />
+        <string id="UP_hint_child" text="Risco anual de morte de crianças pequenas, maior em clãs acima do limite do seu nível." />
+        <string id="UP_hint_battle" text="Membros nocauteados morrem com mais frequência quando o clã ultrapassa o limite do seu nível." />
+        <string id="UP_min_fertility" text="Fertilidade mínima (%)" />
+        <string id="UP_risk_per_member" text="Risco adicional por membro acima do limite (%)" />
+        <string id="UP_loss_per_child" text="Fertilidade perdida por filho (%)" />
+        <string id="UP_decline_age" text="Idade de início do declínio" />
+        <string id="UP_fertility_35" text="Fertilidade aos 35 anos (%)" />
+        <string id="UP_fertility_45" text="Fertilidade aos 45 anos (%)" />
+        <string id="UP_base_risk" text="Risco base (%)" />
+        <string id="UP_risk_per_year" text="Risco adicional por ano após os 35 (%)" />
+        <string id="UP_risk_per_birth" text="Risco adicional por parto anterior (%)" />
+        <string id="UP_yearly_risk" text="Risco anual (%)" />
+        <string id="UP_child_max_age" text="Idade máxima afetada" />
+        <string id="UP_max_added_risk" text="Risco adicional máximo (%)" />
+    </strings>
+</base>
