@@ -4,37 +4,70 @@
         <tag language="Deutsch"/>
     </tags>
     <strings>
+        <!-- General -->
         <string id="UP_group_general" text="Allgemein" />
         <string id="UP_enabled" text="Mod aktivieren" />
-        <string id="UP_hint_enabled" text="Entfernt für alle Clans die Schwangerschaftslimits durch Clangröße und Kinderzahl. Nur das Alter der Mutter und der Vorteil Virile beeinflussen die Chance. Deaktiviert gelten die Spielregeln und die Optionen darunter werden ignoriert." />
-        <string id="UP_group_clan" text="Clangröße" />
-        <string id="UP_group_mother" text="Kinder pro Mutter" />
-        <string id="UP_group_age" text="Fruchtbarkeit nach Alter" />
-        <string id="UP_group_maternal" text="Müttersterblichkeit" />
-        <string id="UP_group_child" text="Kindersterblichkeit" />
-        <string id="UP_group_battle" text="Sterblichkeit im Kampf" />
+        <string id="UP_hint_enabled" text="Ersetzt die Schwangerschaftschance des Spiels für alle Clans.&#xA;Tägliche Chance = 12 % x Alter x Clangröße x Kinder, erhöht durch den Vorteil Viril (Mutter oder Ehepartner).&#xA;Ist die Option deaktiviert, gelten die Standardregeln des Spiels und die Optionen darunter werden ignoriert." />
+
+        <!-- Shared by several settings groups -->
+        <string id="UP_applies_to" text="Gilt für" />
         <string id="UP_target_disabled" text="Deaktiviert" />
         <string id="UP_target_player" text="Clan des Spielers" />
         <string id="UP_target_ai" text="KI-Clans" />
         <string id="UP_target_all" text="Alle Clans" />
-        <string id="UP_applies_to" text="Gilt für" />
-        <string id="UP_hint_clan" text="Die Fruchtbarkeit sinkt, wenn der Clan das Limit seines Rangs überschreitet, aber nie unter das Minimum." />
-        <string id="UP_hint_mother" text="Jedes frühere Kind senkt die Fruchtbarkeit bis zum Minimum." />
-        <string id="UP_hint_age" text="Ersetzt die Standard-Alterskurve: volle Fruchtbarkeit, dann Rückgang bis zum Alter von 45 Jahren." />
-        <string id="UP_hint_maternal" text="Ersetzt das Sterberisiko bei der Geburt. Es steigt ab 35 und mit jeder früheren Geburt." />
-        <string id="UP_hint_child" text="Jährliches Sterberisiko für kleine Kinder, höher in Clans über dem Limit ihres Rangs." />
-        <string id="UP_hint_battle" text="Kampfunfähige Mitglieder sterben häufiger, wenn der Clan das Limit seines Rangs überschreitet." />
-        <string id="UP_min_fertility" text="Minimale Fruchtbarkeit (%)" />
         <string id="UP_risk_per_member" text="Zusatzrisiko pro Mitglied über dem Limit (%)" />
+
+        <!-- Clan size -->
+        <string id="UP_group_clan" text="Clangröße" />
+        <string id="UP_hint_clan" text="Die Fruchtbarkeit sinkt, wenn der Clan das Limit seines Clanrangs überschreitet: 1 - (Mitglieder über dem Limit / Limit). Sie fällt nie unter das Minimum und beträgt 1, wenn sie nicht gilt." />
+        <string id="UP_members_per_tier" text="Mitglieder pro Clanrang vor Strafen" />
+        <string id="UP_hint_members_per_tier" text="Legt fest, wie viele Clanmitglieder pro Clanrang erlaubt sind, bevor Strafen durch die Größe beginnen. Das Basislimit ist 4 plus dieser Wert mal dem Clanrang. Beispiel: 4 ergibt bei Rang 2 ein Limit von 12 Mitgliedern." />
+        <string id="UP_min_fertility_clan" text="Minimaler Clangrößenfaktor (%)" />
+        <string id="UP_hint_min_clan" text="Legt den Mindestwert des Clangrößenfaktors fest, unabhängig davon, wie groß der Clan wird. Beispiel: 25 bedeutet, dass der Faktor nicht unter 0,25 fällt. 100 schaltet die Strafe für die Clangröße aus." />
+
+        <!-- Children per mother -->
+        <string id="UP_group_mother" text="Kinder pro Mutter" />
+        <string id="UP_hint_mother" text="Jedes frühere Kind senkt die Fruchtbarkeit: 1 - (Anzahl der Kinder x Verlust pro Kind), bis zum Minimum. Der Faktor beträgt 1, wenn er nicht gilt.&#xA;&#xA;Das ist eine Spielregel und keine realistische Regel." />
         <string id="UP_loss_per_child" text="Fruchtbarkeitsverlust pro Kind (%)" />
+        <string id="UP_hint_loss_per_child" text="Anteil der normalen Chance, der für jedes Kind verloren geht, das die Mutter schon hat. Beispiel: Bei 20 bleiben mit zwei Kindern 60 %." />
+        <string id="UP_min_fertility_mother" text="Minimaler Kinderfaktor (%)" />
+        <string id="UP_hint_min_mother" text="Legt den Mindestwert des Kinderfaktors der Mutter fest, unabhängig von der Kinderzahl. Beispiel: 25 bedeutet, dass der Faktor nicht unter 0,25 fällt. 100 schaltet die Kinderstrafe aus." />
+
+        <!-- Fertility by age -->
+        <string id="UP_group_age" text="Fruchtbarkeit nach Alter" />
+        <string id="UP_hint_age" text="Ersetzt die Standard-Alterskurve: 1,2 mit 18, minus 0,04 pro Jahr, oder 1,2 x diese Kurve, wenn sie gilt. Volle Fruchtbarkeit, dann ein Rückgang bis zum Alter von 45 Jahren." />
         <string id="UP_decline_age" text="Alter bei Beginn des Rückgangs" />
+        <string id="UP_hint_decline_age" text="Bis zu diesem Alter bleibt die Fruchtbarkeit auf ihrem Maximum, gleich dem Spielwert mit 18 Jahren." />
         <string id="UP_fertility_35" text="Fruchtbarkeit mit 35 (%)" />
+        <string id="UP_hint_fertility_35" text="Anteil der maximalen Fruchtbarkeit, der mit 35 übrig ist. Sie sinkt gleichmäßig ab dem Alter, in dem der Rückgang beginnt." />
         <string id="UP_fertility_45" text="Fruchtbarkeit mit 45 (%)" />
+        <string id="UP_hint_fertility_45" text="Anteil der maximalen Fruchtbarkeit, der mit 45 übrig ist. Sie sinkt gleichmäßig ab 35." />
+
+        <!-- Maternal mortality -->
+        <string id="UP_group_maternal" text="Müttersterblichkeit" />
+        <string id="UP_hint_maternal" text="Ersetzt das Sterberisiko bei der Geburt. Es steigt nach 35 und mit jeder früheren Geburt." />
         <string id="UP_base_risk" text="Grundrisiko (%)" />
         <string id="UP_risk_per_year" text="Zusatzrisiko pro Jahr nach 35 (%)" />
         <string id="UP_risk_per_birth" text="Zusatzrisiko pro früherer Geburt (%)" />
+
+        <!-- Child mortality -->
+        <string id="UP_group_child" text="Kindersterblichkeit" />
+        <string id="UP_hint_child" text="Jährliches Sterberisiko für kleine Kinder, höher in Clans über dem Limit ihres Clanrangs." />
         <string id="UP_yearly_risk" text="Jährliches Risiko (%)" />
         <string id="UP_child_max_age" text="Höchstes betroffenes Alter" />
+
+        <!-- Battle mortality -->
+        <string id="UP_group_battle" text="Sterblichkeit im Kampf" />
+        <string id="UP_hint_battle" text="Verwundete Clanmitglieder sterben eher, wenn der Clan das Limit seines Clanrangs überschreitet." />
         <string id="UP_max_added_risk" text="Maximales Zusatzrisiko (%)" />
+
+        <!-- Miscarriage in battle -->
+        <string id="UP_group_miscarriage" text="Fehlgeburt im Kampf" />
+        <string id="UP_hint_miscarriage" text="Wahrscheinlichkeit, dass ein schwangeres Clanmitglied ihr Kind verliert, wenn sie im Kampf bewusstlos geschlagen wird. Ihr eigenes Überleben folgt den Regeln für die Kampfsterblichkeit." />
+        <string id="UP_miscarriage_chance" text="Fehlgeburtswahrscheinlichkeit (%)" />
+
+        <!-- Messages shown to the player -->
+        <string id="UP_log_child_death" text="Kindersterblichkeit: {CHILD_NAME} stirbt im Alter von {AGE} Jahren" />
+        <string id="UP_log_miscarriage" text="Fehlgeburt bei {MOTHER_NAME}, nachdem sie im Kampf bewusstlos geschlagen wurde" />
     </strings>
 </base>

@@ -28,15 +28,15 @@ public static class UP_Log
         {
             AppendToLogFile(msg);
         }
-
     }
-    
+
     // Logging is called from catch blocks: a failed file write must not raise a new exception there.
     private static void AppendToLogFile(string msg)
     {
         try
         {
-            string logFilePath = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.Desktop), LogFileName);
+            string logFilePath =
+                Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.Desktop), LogFileName);
             File.AppendAllText(logFilePath, msg + Environment.NewLine);
         }
         catch (Exception exception)

@@ -4,37 +4,70 @@
         <tag language="English"/>
     </tags>
     <strings>
+        <!-- General -->
         <string id="UP_group_general" text="General" />
         <string id="UP_enabled" text="Enable mod" />
-        <string id="UP_hint_enabled" text="Removes the pregnancy limits tied to clan size and number of children, for all clans. Only the mother’s age and the Virile perk affect the chance. When disabled, the game’s default rules apply and the options below are ignored." />
-        <string id="UP_group_clan" text="Clan size" />
-        <string id="UP_group_mother" text="Children per mother" />
-        <string id="UP_group_age" text="Fertility by age" />
-        <string id="UP_group_maternal" text="Maternal mortality" />
-        <string id="UP_group_child" text="Child mortality" />
-        <string id="UP_group_battle" text="Battle mortality" />
+        <string id="UP_hint_enabled" text="Replaces the game’s pregnancy chance for all clans.&#xA;Daily chance = 12% x Age x Clan size x Children, increased by the Virile perk (mother or spouse).&#xA;When disabled, the game’s default rules apply and the options below are ignored." />
+
+        <!-- Shared by several settings groups -->
+        <string id="UP_applies_to" text="Applies to" />
         <string id="UP_target_disabled" text="Disabled" />
         <string id="UP_target_player" text="Player clan" />
         <string id="UP_target_ai" text="AI clans" />
         <string id="UP_target_all" text="All clans" />
-        <string id="UP_applies_to" text="Applies to" />
-        <string id="UP_hint_clan" text="Fertility drops when the clan exceeds its tier limit, but never below the minimum." />
-        <string id="UP_hint_mother" text="Each previous child lowers fertility, down to the minimum." />
-        <string id="UP_hint_age" text="Replaces the default age curve: full fertility, then a decline up to age 45." />
-        <string id="UP_hint_maternal" text="Replaces the risk of death in labor. It rises after age 35 and with each previous birth." />
-        <string id="UP_hint_child" text="Yearly risk of death for young children, higher in clans above their tier limit." />
-        <string id="UP_hint_battle" text="Knocked out clan members are more likely to die when the clan exceeds its tier limit." />
-        <string id="UP_min_fertility" text="Minimum fertility (%)" />
         <string id="UP_risk_per_member" text="Added risk per member above the limit (%)" />
+
+        <!-- Clan size -->
+        <string id="UP_group_clan" text="Clan size" />
+        <string id="UP_hint_clan" text="Fertility drops when the clan exceeds its tier limit: 1 - (members above the limit / limit). It never falls below the minimum, and equals 1 when it does not apply." />
+        <string id="UP_members_per_tier" text="Members per clan tier before penalties" />
+        <string id="UP_hint_members_per_tier" text="Sets the number of clan members allowed per clan tier before size-based penalties begin. The base limit is calculated as 4 + this value multiplied by the clan tier. For example, 4 gives a limit of 12 members at tier 2." />
+        <string id="UP_min_fertility_clan" text="Minimum clan size factor (%)" />
+        <string id="UP_hint_min_clan" text="Sets the minimum value of the clan size factor, regardless of how large the clan becomes. For example, 25 means the factor cannot fall below 0.25. 100 disables the clan size penalty." />
+
+        <!-- Children per mother -->
+        <string id="UP_group_mother" text="Children per mother" />
+        <string id="UP_hint_mother" text="Each previous child lowers fertility: 1 - (number of children x loss per child), down to the minimum. It equals 1 when it does not apply.&#xA;&#xA;This is a gameplay rule, not a realistic one." />
         <string id="UP_loss_per_child" text="Fertility lost per child (%)" />
+        <string id="UP_hint_loss_per_child" text="Share of the normal chance lost for each child the mother already has. Example: with 20, two children leave 60%." />
+        <string id="UP_min_fertility_mother" text="Minimum children factor (%)" />
+        <string id="UP_hint_min_mother" text="Sets the minimum value of the mother's children factor, regardless of how many children she has. For example, 25 means the factor cannot fall below 0.25. 100 disables the children penalty." />
+
+        <!-- Fertility by age -->
+        <string id="UP_group_age" text="Fertility by age" />
+        <string id="UP_hint_age" text="Replaces the default age curve: 1.2 at 18, minus 0.04 per year, or 1.2 x this curve when it applies. Full fertility, then a decline up to age 45." />
         <string id="UP_decline_age" text="Age when decline starts" />
+        <string id="UP_hint_decline_age" text="Up to this age, fertility stays at its maximum, equal to the game’s value at age 18." />
         <string id="UP_fertility_35" text="Fertility at age 35 (%)" />
+        <string id="UP_hint_fertility_35" text="Share of maximum fertility left at 35. It drops steadily from the age when decline starts." />
         <string id="UP_fertility_45" text="Fertility at age 45 (%)" />
+        <string id="UP_hint_fertility_45" text="Share of maximum fertility left at 45. It drops steadily from age 35." />
+
+        <!-- Maternal mortality -->
+        <string id="UP_group_maternal" text="Maternal mortality" />
+        <string id="UP_hint_maternal" text="Replaces the risk of death in labor. It rises after age 35 and with each previous birth." />
         <string id="UP_base_risk" text="Base risk (%)" />
         <string id="UP_risk_per_year" text="Added risk per year after 35 (%)" />
         <string id="UP_risk_per_birth" text="Added risk per previous birth (%)" />
+
+        <!-- Child mortality -->
+        <string id="UP_group_child" text="Child mortality" />
+        <string id="UP_hint_child" text="Yearly risk of death for young children, higher in clans above their tier limit." />
         <string id="UP_yearly_risk" text="Yearly risk (%)" />
         <string id="UP_child_max_age" text="Maximum age affected" />
+
+        <!-- Battle mortality -->
+        <string id="UP_group_battle" text="Battle mortality" />
+        <string id="UP_hint_battle" text="Knocked out clan members are more likely to die when the clan exceeds its tier limit." />
         <string id="UP_max_added_risk" text="Maximum added risk (%)" />
+
+        <!-- Miscarriage in battle -->
+        <string id="UP_group_miscarriage" text="Miscarriage in battle" />
+        <string id="UP_hint_miscarriage" text="Chance that a pregnant clan member loses her child when she is knocked out in battle. The mother's own survival follows the battle mortality rules." />
+        <string id="UP_miscarriage_chance" text="Miscarriage chance (%)" />
+
+        <!-- Messages shown to the player -->
+        <string id="UP_log_child_death" text="Child mortality: {CHILD_NAME} dies at age {AGE}" />
+        <string id="UP_log_miscarriage" text="Miscarriage for {MOTHER_NAME} after being knocked out in battle" />
     </strings>
 </base>
