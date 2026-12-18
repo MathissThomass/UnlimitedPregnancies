@@ -4,50 +4,69 @@
         <tag language="日本語"/>
     </tags>
     <strings>
+        <!-- General -->
         <string id="UP_group_general" text="全般" />
         <string id="UP_enabled" text="MODを有効化" />
         <string id="UP_hint_enabled" text="すべてのクランについて、ゲームの妊娠確率を置き換えます。&#xA;1日の確率 = 12% x 年齢 x クラン規模 x 子供。パーク「男らしい」で増加します（母親または配偶者）。&#xA;無効のときはゲーム既定のルールが適用され、下の項目は無視されます。" />
-        <string id="UP_group_clan" text="クランの規模" />
-        <string id="UP_group_mother" text="母親ごとの子供" />
-        <string id="UP_group_age" text="年齢別の出生力" />
-        <string id="UP_group_maternal" text="出産時の母親の死亡" />
-        <string id="UP_group_child" text="子供の死亡" />
-        <string id="UP_group_battle" text="戦闘での死亡" />
+
+        <!-- Shared by several settings groups -->
+        <string id="UP_applies_to" text="適用先" />
         <string id="UP_target_disabled" text="無効" />
         <string id="UP_target_player" text="プレイヤーのクラン" />
         <string id="UP_target_ai" text="AIのクラン" />
         <string id="UP_target_all" text="すべてのクラン" />
-        <string id="UP_applies_to" text="適用先" />
+        <string id="UP_risk_per_member" text="上限を超えた構成員1人あたりの追加リスク (%)" />
+
+        <!-- Clan size -->
+        <string id="UP_group_clan" text="クランの規模" />
         <string id="UP_hint_clan" text="クランがクランTierの上限を超えると出生力は下がります: 1 - (上限を超えた構成員 / 上限)。最低値より下にはならず、適用されないときは1になります。" />
         <string id="UP_members_per_tier" text="ペナルティ前のクランTierあたりの構成員" />
         <string id="UP_hint_members_per_tier" text="規模によるペナルティが始まる前に、クランTierごとに許可される構成員数を決めます。基本上限は 4 + この値 x クランTier です。たとえば4なら、Tier 2の上限は構成員12人です。" />
+        <string id="UP_min_fertility_clan" text="クラン規模係数の最低値 (%)" />
+        <string id="UP_hint_min_clan" text="クランがどれほど大きくなっても、クラン規模係数の最低値を決めます。たとえば25なら、係数は0.25より下がりません。100でクラン規模のペナルティは無効になります。" />
+
+        <!-- Children per mother -->
+        <string id="UP_group_mother" text="母親ごとの子供" />
         <string id="UP_hint_mother" text="すでにいる子供が1人増えるごとに出生力は下がります: 1 - (子供の数 x 子供1人あたりの減少)、最低値まで。適用されないときは1になります。&#xA;&#xA;これは現実の規則ではなく、ゲーム上の規則です。" />
-        <string id="UP_hint_age" text="既定の年齢曲線を置き換えます。18歳で1.2、その後1年ごとに0.04減少。適用される場合は1.2 x この曲線です。出生力は最大のあと、45歳まで低下します。" />
-        <string id="UP_hint_maternal" text="出産時の死亡リスクを置き換えます。35歳以降と、以前の出産のたびに上がります。" />
-        <string id="UP_hint_child" text="幼い子供の年間死亡リスクです。クランTierの上限を超えたクランでは高くなります。" />
-        <string id="UP_hint_battle" text="クランがクランTierの上限を超えると、負傷したクランの構成員は死亡しやすくなります。" />
-        <string id="UP_risk_per_member" text="上限を超えた構成員1人あたりの追加リスク (%)" />
         <string id="UP_loss_per_child" text="子供1人あたりの出生力低下 (%)" />
+        <string id="UP_hint_loss_per_child" text="母親がすでに持つ子供1人ごとに失われる、通常の確率の割合です。例: 20なら、子供2人で60%が残ります。" />
+        <string id="UP_min_fertility_mother" text="子供係数の最低値 (%)" />
+        <string id="UP_hint_min_mother" text="子供が何人いても、母親の子供係数の最低値を決めます。たとえば25なら、係数は0.25より下がりません。100で子供のペナルティは無効になります。" />
+
+        <!-- Fertility by age -->
+        <string id="UP_group_age" text="年齢別の出生力" />
+        <string id="UP_hint_age" text="既定の年齢曲線を置き換えます。18歳で1.2、その後1年ごとに0.04減少。適用される場合は1.2 x この曲線です。出生力は最大のあと、45歳まで低下します。" />
         <string id="UP_decline_age" text="低下が始まる年齢" />
+        <string id="UP_hint_decline_age" text="この年齢までは出生力が最大のままで、ゲームの18歳の値と同じです。" />
         <string id="UP_fertility_35" text="35歳の出生力 (%)" />
+        <string id="UP_hint_fertility_35" text="35歳の時点で残る最大出生力の割合です。低下が始まる年齢から一定の割合で下がります。" />
         <string id="UP_fertility_45" text="45歳の出生力 (%)" />
+        <string id="UP_hint_fertility_45" text="45歳の時点で残る最大出生力の割合です。35歳から一定の割合で下がります。" />
+
+        <!-- Maternal mortality -->
+        <string id="UP_group_maternal" text="出産時の母親の死亡" />
+        <string id="UP_hint_maternal" text="出産時の死亡リスクを置き換えます。35歳以降と、以前の出産のたびに上がります。" />
         <string id="UP_base_risk" text="基本リスク (%)" />
         <string id="UP_risk_per_year" text="35歳以降の1年あたりの追加リスク (%)" />
         <string id="UP_risk_per_birth" text="以前の出産1回あたりの追加リスク (%)" />
+
+        <!-- Child mortality -->
+        <string id="UP_group_child" text="子供の死亡" />
+        <string id="UP_hint_child" text="幼い子供の年間死亡リスクです。クランTierの上限を超えたクランでは高くなります。" />
         <string id="UP_yearly_risk" text="年間リスク (%)" />
         <string id="UP_child_max_age" text="影響を受ける最大年齢" />
+
+        <!-- Battle mortality -->
+        <string id="UP_group_battle" text="戦闘での死亡" />
+        <string id="UP_hint_battle" text="クランがクランTierの上限を超えると、負傷したクランの構成員は死亡しやすくなります。" />
         <string id="UP_max_added_risk" text="追加リスクの上限 (%)" />
-        <string id="UP_min_fertility_clan" text="クラン規模係数の最低値 (%)" />
-        <string id="UP_min_fertility_mother" text="子供係数の最低値 (%)" />
-        <string id="UP_hint_min_clan" text="クランがどれほど大きくなっても、クラン規模係数の最低値を決めます。たとえば25なら、係数は0.25より下がりません。100でクラン規模のペナルティは無効になります。" />
-        <string id="UP_hint_min_mother" text="子供が何人いても、母親の子供係数の最低値を決めます。たとえば25なら、係数は0.25より下がりません。100で子供のペナルティは無効になります。" />
-        <string id="UP_hint_loss_per_child" text="母親がすでに持つ子供1人ごとに失われる、通常の確率の割合です。例: 20なら、子供2人で60%が残ります。" />
-        <string id="UP_hint_decline_age" text="この年齢までは出生力が最大のままで、ゲームの18歳の値と同じです。" />
-        <string id="UP_hint_fertility_35" text="35歳の時点で残る最大出生力の割合です。低下が始まる年齢から一定の割合で下がります。" />
-        <string id="UP_hint_fertility_45" text="45歳の時点で残る最大出生力の割合です。35歳から一定の割合で下がります。" />
+
+        <!-- Miscarriage in battle -->
         <string id="UP_group_miscarriage" text="戦闘中の流産" />
         <string id="UP_hint_miscarriage" text="妊娠中の一族メンバーが戦闘で気絶したときに子供を失う確率。母親自身の生死は戦闘時の死亡ルールに従います。" />
         <string id="UP_miscarriage_chance" text="流産の確率（%）" />
+
+        <!-- Messages shown to the player -->
         <string id="UP_log_child_death" text="子供の死亡：{CHILD_NAME}が{AGE}歳で死亡しました" />
         <string id="UP_log_miscarriage" text="{MOTHER_NAME}が戦闘で気絶した後に流産しました" />
     </strings>

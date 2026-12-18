@@ -4,50 +4,69 @@
         <tag language="Türkçe"/>
     </tags>
     <strings>
+        <!-- General -->
         <string id="UP_group_general" text="Genel" />
         <string id="UP_enabled" text="Modu etkinleştir" />
         <string id="UP_hint_enabled" text="Tüm klanlar için oyunun hamilelik şansını değiştirir.&#xA;Günlük şans = %12 x Yaş x Klan büyüklüğü x Çocuklar. Yiğit getirisiyle artar (anne veya eş).&#xA;Devre dışıyken oyunun varsayılan kuralları geçerlidir ve aşağıdaki seçenekler yok sayılır." />
-        <string id="UP_group_clan" text="Klan büyüklüğü" />
-        <string id="UP_group_mother" text="Anne başına çocuk" />
-        <string id="UP_group_age" text="Yaşa göre doğurganlık" />
-        <string id="UP_group_maternal" text="Doğumda anne ölümü" />
-        <string id="UP_group_child" text="Çocuk ölümü" />
-        <string id="UP_group_battle" text="Savaşta ölüm" />
+
+        <!-- Shared by several settings groups -->
+        <string id="UP_applies_to" text="Şunlara uygulanır" />
         <string id="UP_target_disabled" text="Devre dışı" />
         <string id="UP_target_player" text="Oyuncu klanı" />
         <string id="UP_target_ai" text="Yapay zekâ klanları" />
         <string id="UP_target_all" text="Tüm klanlar" />
-        <string id="UP_applies_to" text="Şunlara uygulanır" />
+        <string id="UP_risk_per_member" text="Sınırın üstündeki üye başına ek risk (%)" />
+
+        <!-- Clan size -->
+        <string id="UP_group_clan" text="Klan büyüklüğü" />
         <string id="UP_hint_clan" text="Klan, kademe sınırını aştığında doğurganlık düşer: 1 - (sınırın üstündeki üyeler / sınır). Asla minimumun altına inmez ve uygulanmadığında 1 olur." />
         <string id="UP_members_per_tier" text="Cezalardan önce klan kademesi başına üye" />
         <string id="UP_hint_members_per_tier" text="Büyüklük cezaları başlamadan önce klan kademesi başına izin verilen üye sayısını belirler. Temel sınır, 4 artı bu değerin klan kademesiyle çarpımıdır. Örneğin 4, 2. kademede 12 üyelik bir sınır verir." />
+        <string id="UP_min_fertility_clan" text="Minimum klan büyüklüğü çarpanı (%)" />
+        <string id="UP_hint_min_clan" text="Klan ne kadar büyürse büyüsün, klan büyüklüğü çarpanının en düşük değerini belirler. Örneğin 25, çarpanın 0,25 altına inmesini engeller. 100, klan büyüklüğü cezasını kapatır." />
+
+        <!-- Children per mother -->
+        <string id="UP_group_mother" text="Anne başına çocuk" />
         <string id="UP_hint_mother" text="Önceki her çocuk doğurganlığı düşürür: 1 - (çocuk sayısı x çocuk başına kayıp), minimuma kadar. Faktör uygulanmadığında 1 olur.&#xA;&#xA;Bu bir oyun kuralıdır, gerçekçi bir kural değildir." />
-        <string id="UP_hint_age" text="Varsayılan yaş eğrisinin yerini alır: 18 yaşında 1,2, her yıl 0,04 azalır; uygulanıyorsa 1,2 x bu eğri. Tam doğurganlık, ardından 45 yaşa kadar düşüş." />
-        <string id="UP_hint_maternal" text="Doğumda ölüm riskinin yerini alır. 35 yaşından sonra ve her önceki doğumla artar." />
-        <string id="UP_hint_child" text="Küçük çocuklar için yıllık ölüm riski, kademe sınırını aşan klanlarda daha yüksektir." />
-        <string id="UP_hint_battle" text="Klan kademe sınırını aştığında yaralı klan üyeleri daha sık ölür." />
-        <string id="UP_risk_per_member" text="Sınırın üstündeki üye başına ek risk (%)" />
         <string id="UP_loss_per_child" text="Çocuk başına doğurganlık kaybı (%)" />
+        <string id="UP_hint_loss_per_child" text="Annenin hâlihazırda sahip olduğu her çocuk için kaybedilen normal şans payı. Örnek: 20 ile iki çocuk %60 bırakır." />
+        <string id="UP_min_fertility_mother" text="Minimum çocuk çarpanı (%)" />
+        <string id="UP_hint_min_mother" text="Kaç çocuğu olursa olsun, annenin çocuk çarpanının en düşük değerini belirler. Örneğin 25, çarpanın 0,25 altına inmesini engeller. 100, çocuk cezasını kapatır." />
+
+        <!-- Fertility by age -->
+        <string id="UP_group_age" text="Yaşa göre doğurganlık" />
+        <string id="UP_hint_age" text="Varsayılan yaş eğrisinin yerini alır: 18 yaşında 1,2, her yıl 0,04 azalır; uygulanıyorsa 1,2 x bu eğri. Tam doğurganlık, ardından 45 yaşa kadar düşüş." />
         <string id="UP_decline_age" text="Düşüşün başladığı yaş" />
+        <string id="UP_hint_decline_age" text="Bu yaşa kadar doğurganlık en yüksek değerinde kalır ve oyundaki 18 yaş değerine eşittir." />
         <string id="UP_fertility_35" text="35 yaşında doğurganlık (%)" />
+        <string id="UP_hint_fertility_35" text="35 yaşında kalan en yüksek doğurganlık payı. Düşüşün başladığı yaştan itibaren düzenli azalır." />
         <string id="UP_fertility_45" text="45 yaşında doğurganlık (%)" />
+        <string id="UP_hint_fertility_45" text="45 yaşında kalan en yüksek doğurganlık payı. 35 yaşından itibaren düzenli azalır." />
+
+        <!-- Maternal mortality -->
+        <string id="UP_group_maternal" text="Doğumda anne ölümü" />
+        <string id="UP_hint_maternal" text="Doğumda ölüm riskinin yerini alır. 35 yaşından sonra ve her önceki doğumla artar." />
         <string id="UP_base_risk" text="Temel risk (%)" />
         <string id="UP_risk_per_year" text="35 sonrası yıl başına ek risk (%)" />
         <string id="UP_risk_per_birth" text="Önceki doğum başına ek risk (%)" />
+
+        <!-- Child mortality -->
+        <string id="UP_group_child" text="Çocuk ölümü" />
+        <string id="UP_hint_child" text="Küçük çocuklar için yıllık ölüm riski, kademe sınırını aşan klanlarda daha yüksektir." />
         <string id="UP_yearly_risk" text="Yıllık risk (%)" />
         <string id="UP_child_max_age" text="Etkilenen en yüksek yaş" />
+
+        <!-- Battle mortality -->
+        <string id="UP_group_battle" text="Savaşta ölüm" />
+        <string id="UP_hint_battle" text="Klan kademe sınırını aştığında yaralı klan üyeleri daha sık ölür." />
         <string id="UP_max_added_risk" text="En yüksek ek risk (%)" />
-        <string id="UP_min_fertility_clan" text="Minimum klan büyüklüğü çarpanı (%)" />
-        <string id="UP_min_fertility_mother" text="Minimum çocuk çarpanı (%)" />
-        <string id="UP_hint_min_clan" text="Klan ne kadar büyürse büyüsün, klan büyüklüğü çarpanının en düşük değerini belirler. Örneğin 25, çarpanın 0,25 altına inmesini engeller. 100, klan büyüklüğü cezasını kapatır." />
-        <string id="UP_hint_min_mother" text="Kaç çocuğu olursa olsun, annenin çocuk çarpanının en düşük değerini belirler. Örneğin 25, çarpanın 0,25 altına inmesini engeller. 100, çocuk cezasını kapatır." />
-        <string id="UP_hint_loss_per_child" text="Annenin hâlihazırda sahip olduğu her çocuk için kaybedilen normal şans payı. Örnek: 20 ile iki çocuk %60 bırakır." />
-        <string id="UP_hint_decline_age" text="Bu yaşa kadar doğurganlık en yüksek değerinde kalır ve oyundaki 18 yaş değerine eşittir." />
-        <string id="UP_hint_fertility_35" text="35 yaşında kalan en yüksek doğurganlık payı. Düşüşün başladığı yaştan itibaren düzenli azalır." />
-        <string id="UP_hint_fertility_45" text="45 yaşında kalan en yüksek doğurganlık payı. 35 yaşından itibaren düzenli azalır." />
+
+        <!-- Miscarriage in battle -->
         <string id="UP_group_miscarriage" text="Savaşta düşük" />
         <string id="UP_hint_miscarriage" text="Hamile bir klan üyesinin savaşta bayıltıldığında çocuğunu kaybetme olasılığı. Annenin hayatta kalması savaş ölüm kurallarına göre belirlenir." />
         <string id="UP_miscarriage_chance" text="Düşük olasılığı (%)" />
+
+        <!-- Messages shown to the player -->
         <string id="UP_log_child_death" text="Çocuk ölümü: {CHILD_NAME} {AGE} yaşında öldü" />
         <string id="UP_log_miscarriage" text="{MOTHER_NAME}, savaşta bayıltıldıktan sonra düşük yaptı" />
     </strings>

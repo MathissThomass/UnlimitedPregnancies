@@ -4,50 +4,69 @@
         <tag language="Português (BR)"/>
     </tags>
     <strings>
+        <!-- General -->
         <string id="UP_group_general" text="Geral" />
         <string id="UP_enabled" text="Ativar mod" />
         <string id="UP_hint_enabled" text="Substitui a chance de gravidez do jogo para todos os clãs.&#xA;Chance diária = 12% x Idade x Tamanho do clã x Filhos, aumentada pela vantagem Viril (mãe ou cônjuge).&#xA;Desativado, valem as regras padrão do jogo e as opções abaixo são ignoradas." />
-        <string id="UP_group_clan" text="Tamanho do clã" />
-        <string id="UP_group_mother" text="Filhos por mãe" />
-        <string id="UP_group_age" text="Fertilidade por idade" />
-        <string id="UP_group_maternal" text="Mortalidade materna" />
-        <string id="UP_group_child" text="Mortalidade infantil" />
-        <string id="UP_group_battle" text="Mortalidade em batalha" />
+
+        <!-- Shared by several settings groups -->
+        <string id="UP_applies_to" text="Aplica-se a" />
         <string id="UP_target_disabled" text="Desativado" />
         <string id="UP_target_player" text="Clã do jogador" />
         <string id="UP_target_ai" text="Clãs da IA" />
         <string id="UP_target_all" text="Todos os clãs" />
-        <string id="UP_applies_to" text="Aplica-se a" />
+        <string id="UP_risk_per_member" text="Risco adicional por membro acima do limite (%)" />
+
+        <!-- Clan size -->
+        <string id="UP_group_clan" text="Tamanho do clã" />
         <string id="UP_hint_clan" text="A fertilidade cai quando o clã ultrapassa o limite da sua categoria: 1 - (membros acima do limite / limite). Nunca fica abaixo do mínimo e vale 1 quando não se aplica." />
         <string id="UP_members_per_tier" text="Membros por categoria do clã antes das penalidades" />
         <string id="UP_hint_members_per_tier" text="Define quantos membros do clã são permitidos por categoria do clã antes de começarem as penalidades por tamanho. O limite base é calculado como 4 + este valor multiplicado pela categoria do clã. Por exemplo, 4 dá um limite de 12 membros na categoria 2." />
+        <string id="UP_min_fertility_clan" text="Fator mínimo do tamanho do clã (%)" />
+        <string id="UP_hint_min_clan" text="Define o valor mínimo do fator de tamanho do clã, por maior que o clã fique. Por exemplo, 25 impede que o fator caia abaixo de 0,25. 100 desativa a penalidade de tamanho do clã." />
+
+        <!-- Children per mother -->
+        <string id="UP_group_mother" text="Filhos por mãe" />
         <string id="UP_hint_mother" text="Cada filho anterior reduz a fertilidade: 1 - (número de filhos x perda por filho), até o mínimo. O fator vale 1 quando não se aplica.&#xA;&#xA;Esta é uma regra de jogo, não uma regra realista." />
-        <string id="UP_hint_age" text="Substitui a curva de idade padrão: 1,2 aos 18, menos 0,04 por ano, ou 1,2 x esta curva se ela se aplicar. Fertilidade plena e depois um declínio até os 45 anos." />
-        <string id="UP_hint_maternal" text="Substitui o risco de morte no parto. Ele aumenta após os 35 anos e a cada parto anterior." />
-        <string id="UP_hint_child" text="Risco anual de morte de crianças pequenas, maior em clãs acima do limite da sua categoria." />
-        <string id="UP_hint_battle" text="Membros feridos do clã morrem com mais frequência quando o clã ultrapassa o limite da sua categoria." />
-        <string id="UP_risk_per_member" text="Risco adicional por membro acima do limite (%)" />
         <string id="UP_loss_per_child" text="Fertilidade perdida por filho (%)" />
+        <string id="UP_hint_loss_per_child" text="Parte da chance normal perdida por cada filho que a mãe já tem. Exemplo: com 20, dois filhos deixam 60%." />
+        <string id="UP_min_fertility_mother" text="Fator mínimo dos filhos (%)" />
+        <string id="UP_hint_min_mother" text="Define o valor mínimo do fator de filhos da mãe, não importa quantos ela tenha. Por exemplo, 25 impede que o fator caia abaixo de 0,25. 100 desativa a penalidade dos filhos." />
+
+        <!-- Fertility by age -->
+        <string id="UP_group_age" text="Fertilidade por idade" />
+        <string id="UP_hint_age" text="Substitui a curva de idade padrão: 1,2 aos 18, menos 0,04 por ano, ou 1,2 x esta curva se ela se aplicar. Fertilidade plena e depois um declínio até os 45 anos." />
         <string id="UP_decline_age" text="Idade de início do declínio" />
+        <string id="UP_hint_decline_age" text="Até esta idade, a fertilidade permanece no máximo, igual ao valor do jogo aos 18 anos." />
         <string id="UP_fertility_35" text="Fertilidade aos 35 anos (%)" />
+        <string id="UP_hint_fertility_35" text="Parte da fertilidade máxima restante aos 35. Cai de forma constante a partir da idade em que o declínio começa." />
         <string id="UP_fertility_45" text="Fertilidade aos 45 anos (%)" />
+        <string id="UP_hint_fertility_45" text="Parte da fertilidade máxima restante aos 45. Cai de forma constante a partir dos 35." />
+
+        <!-- Maternal mortality -->
+        <string id="UP_group_maternal" text="Mortalidade materna" />
+        <string id="UP_hint_maternal" text="Substitui o risco de morte no parto. Ele aumenta após os 35 anos e a cada parto anterior." />
         <string id="UP_base_risk" text="Risco base (%)" />
         <string id="UP_risk_per_year" text="Risco adicional por ano após os 35 (%)" />
         <string id="UP_risk_per_birth" text="Risco adicional por parto anterior (%)" />
+
+        <!-- Child mortality -->
+        <string id="UP_group_child" text="Mortalidade infantil" />
+        <string id="UP_hint_child" text="Risco anual de morte de crianças pequenas, maior em clãs acima do limite da sua categoria." />
         <string id="UP_yearly_risk" text="Risco anual (%)" />
         <string id="UP_child_max_age" text="Idade máxima afetada" />
+
+        <!-- Battle mortality -->
+        <string id="UP_group_battle" text="Mortalidade em batalha" />
+        <string id="UP_hint_battle" text="Membros feridos do clã morrem com mais frequência quando o clã ultrapassa o limite da sua categoria." />
         <string id="UP_max_added_risk" text="Risco adicional máximo (%)" />
-        <string id="UP_min_fertility_clan" text="Fator mínimo do tamanho do clã (%)" />
-        <string id="UP_min_fertility_mother" text="Fator mínimo dos filhos (%)" />
-        <string id="UP_hint_min_clan" text="Define o valor mínimo do fator de tamanho do clã, por maior que o clã fique. Por exemplo, 25 impede que o fator caia abaixo de 0,25. 100 desativa a penalidade de tamanho do clã." />
-        <string id="UP_hint_min_mother" text="Define o valor mínimo do fator de filhos da mãe, não importa quantos ela tenha. Por exemplo, 25 impede que o fator caia abaixo de 0,25. 100 desativa a penalidade dos filhos." />
-        <string id="UP_hint_loss_per_child" text="Parte da chance normal perdida por cada filho que a mãe já tem. Exemplo: com 20, dois filhos deixam 60%." />
-        <string id="UP_hint_decline_age" text="Até esta idade, a fertilidade permanece no máximo, igual ao valor do jogo aos 18 anos." />
-        <string id="UP_hint_fertility_35" text="Parte da fertilidade máxima restante aos 35. Cai de forma constante a partir da idade em que o declínio começa." />
-        <string id="UP_hint_fertility_45" text="Parte da fertilidade máxima restante aos 45. Cai de forma constante a partir dos 35." />
+
+        <!-- Miscarriage in battle -->
         <string id="UP_group_miscarriage" text="Aborto espontâneo em batalha" />
         <string id="UP_hint_miscarriage" text="Chance de uma integrante grávida do clã perder o filho ao ser nocauteada em batalha. A sobrevivência da mãe segue as regras de mortalidade em batalha." />
         <string id="UP_miscarriage_chance" text="Chance de aborto espontâneo (%)" />
+
+        <!-- Messages shown to the player -->
         <string id="UP_log_child_death" text="Mortalidade infantil: {CHILD_NAME} morre aos {AGE} anos" />
         <string id="UP_log_miscarriage" text="Aborto espontâneo de {MOTHER_NAME} após ser nocauteada em batalha" />
     </strings>
