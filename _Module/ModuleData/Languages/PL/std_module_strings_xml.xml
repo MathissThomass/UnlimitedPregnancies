@@ -6,7 +6,7 @@
     <strings>
         <string id="UP_group_general" text="Ogólne" />
         <string id="UP_enabled" text="Włącz mod" />
-        <string id="UP_hint_enabled" text="Usuwa we wszystkich klanach limity ciąż zależne od wielkości klanu i liczby dzieci. Na szansę wpływają tylko wiek matki i atut Virile. Po wyłączeniu obowiązują zasady gry, a poniższe opcje są ignorowane." />
+        <string id="UP_hint_enabled" text="Zastępuje szansę ciąży z gry dla wszystkich klanów.&#xA;Dzienna szansa = 12% x Wiek x Wielkość klanu x Dzieci, zwiększona przez talent Tężyzna (matka lub małżonek).&#xA;Po wyłączeniu obowiązują domyślne zasady gry, a poniższe opcje są ignorowane." />
         <string id="UP_group_clan" text="Wielkość klanu" />
         <string id="UP_group_mother" text="Dzieci na matkę" />
         <string id="UP_group_age" text="Płodność według wieku" />
@@ -18,13 +18,14 @@
         <string id="UP_target_ai" text="Klany SI" />
         <string id="UP_target_all" text="Wszystkie klany" />
         <string id="UP_applies_to" text="Dotyczy" />
-        <string id="UP_hint_clan" text="Płodność spada, gdy klan przekracza limit swojego poziomu, ale nigdy poniżej minimum." />
-        <string id="UP_hint_mother" text="Każde wcześniejsze dziecko obniża płodność, aż do minimum." />
-        <string id="UP_hint_age" text="Zastępuje domyślną krzywą wieku: pełna płodność, potem spadek do 45. roku życia." />
+        <string id="UP_hint_clan" text="Płodność spada, gdy klan przekracza limit swojej rangi: 1 - (członkowie ponad limit / limit). Nigdy nie spada poniżej minimum i wynosi 1, gdy nie obowiązuje." />
+        <string id="UP_members_per_tier" text="Członkowie na rangę klanu przed karami" />
+        <string id="UP_hint_members_per_tier" text="Ustala, ilu członków klanu przypada na rangę klanu, zanim zaczną się kary za wielkość. Limit podstawowy to 4 plus ta wartość pomnożona przez rangę klanu. Na przykład 4 daje limit 12 członków przy randze 2." />
+        <string id="UP_hint_mother" text="Każde wcześniejsze dziecko obniża płodność: 1 - (liczba dzieci x utrata na dziecko), aż do minimum. Czynnik wynosi 1, gdy nie obowiązuje.&#xA;&#xA;To zasada rozgrywki, a nie zasada realistyczna." />
+        <string id="UP_hint_age" text="Zastępuje domyślną krzywą wieku: 1,2 w wieku 18 lat, minus 0,04 za rok, albo 1,2 x ta krzywa, jeśli obowiązuje. Pełna płodność, potem spadek do 45. roku życia." />
         <string id="UP_hint_maternal" text="Zastępuje ryzyko śmierci przy porodzie. Rośnie po 35. roku życia i z każdym wcześniejszym porodem." />
-        <string id="UP_hint_child" text="Roczne ryzyko śmierci małych dzieci, wyższe w klanach powyżej limitu poziomu." />
-        <string id="UP_hint_battle" text="Powaleni członkowie częściej giną, gdy klan przekracza limit swojego poziomu." />
-        <string id="UP_min_fertility" text="Minimalna płodność (%)" />
+        <string id="UP_hint_child" text="Roczne ryzyko śmierci małych dzieci, wyższe w klanach powyżej limitu ich rangi." />
+        <string id="UP_hint_battle" text="Ranni członkowie klanu częściej giną, gdy klan przekracza limit swojej rangi." />
         <string id="UP_risk_per_member" text="Dodatkowe ryzyko za członka ponad limit (%)" />
         <string id="UP_loss_per_child" text="Utrata płodności za dziecko (%)" />
         <string id="UP_decline_age" text="Wiek rozpoczęcia spadku" />
@@ -36,5 +37,18 @@
         <string id="UP_yearly_risk" text="Roczne ryzyko (%)" />
         <string id="UP_child_max_age" text="Maksymalny objęty wiek" />
         <string id="UP_max_added_risk" text="Maksymalne dodatkowe ryzyko (%)" />
+        <string id="UP_min_fertility_clan" text="Minimalny czynnik wielkości klanu (%)" />
+        <string id="UP_min_fertility_mother" text="Minimalny czynnik dzieci (%)" />
+        <string id="UP_hint_min_clan" text="Ustala minimalną wartość czynnika wielkości klanu, niezależnie od tego, jak duży stanie się klan. Na przykład 25 nie pozwala czynnikowi spaść poniżej 0,25. 100 wyłącza karę za wielkość klanu." />
+        <string id="UP_hint_min_mother" text="Ustala minimalną wartość czynnika dzieci matki, niezależnie od ich liczby. Na przykład 25 nie pozwala czynnikowi spaść poniżej 0,25. 100 wyłącza karę za dzieci." />
+        <string id="UP_hint_loss_per_child" text="Część normalnej szansy tracona za każde dziecko, które matka już ma. Przykład: przy 20 dwoje dzieci zostawia 60%." />
+        <string id="UP_hint_decline_age" text="Do tego wieku płodność pozostaje maksymalna i równa wartości z gry w wieku 18 lat." />
+        <string id="UP_hint_fertility_35" text="Część maksymalnej płodności pozostała w wieku 35 lat. Spada równomiernie od wieku, w którym zaczyna się spadek." />
+        <string id="UP_hint_fertility_45" text="Część maksymalnej płodności pozostała w wieku 45 lat. Spada równomiernie od 35. roku życia." />
+        <string id="UP_group_miscarriage" text="Poronienie w bitwie" />
+        <string id="UP_hint_miscarriage" text="Szansa, że ciężarna członkini klanu straci dziecko, gdy zostanie znokautowana w bitwie. Przeżycie samej matki podlega zasadom śmiertelności w bitwie." />
+        <string id="UP_miscarriage_chance" text="Szansa na poronienie (%)" />
+        <string id="UP_log_child_death" text="Śmiertelność dzieci: {CHILD_NAME} umiera w wieku {AGE} lat" />
+        <string id="UP_log_miscarriage" text="Poronienie u {MOTHER_NAME} po znokautowaniu w bitwie" />
     </strings>
 </base>

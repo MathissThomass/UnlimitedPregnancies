@@ -6,7 +6,7 @@
     <strings>
         <string id="UP_group_general" text="常规" />
         <string id="UP_enabled" text="启用模组" />
-        <string id="UP_hint_enabled" text="取消所有家族中与家族规模和子女数量相关的怀孕限制。仅母亲年龄和Virile特技影响怀孕几率。禁用后使用游戏默认规则，下方选项将被忽略。" />
+        <string id="UP_hint_enabled" text="替换所有家族的游戏怀孕几率。&#xA;每日几率 = 12% x 年龄 x 家族规模 x 子女，并由特长「儿孙满堂」提高（母亲或配偶）。&#xA;禁用后使用游戏默认规则，下方选项将被忽略。" />
         <string id="UP_group_clan" text="家族规模" />
         <string id="UP_group_mother" text="每位母亲的子女" />
         <string id="UP_group_age" text="按年龄的生育力" />
@@ -18,23 +18,37 @@
         <string id="UP_target_ai" text="AI家族" />
         <string id="UP_target_all" text="所有家族" />
         <string id="UP_applies_to" text="适用于" />
-        <string id="UP_hint_clan" text="家族超过等级上限时生育力下降，但不会低于最低值。" />
-        <string id="UP_hint_mother" text="每个已有子女都会降低生育力，直至最低值。" />
-        <string id="UP_hint_age" text="替换默认年龄曲线：先是完全生育力，之后下降直至45岁。" />
-        <string id="UP_hint_maternal" text="替换分娩死亡风险。35岁后及每次既往分娩都会提高风险。" />
-        <string id="UP_hint_child" text="幼儿的年度死亡风险，超过等级上限的家族更高。" />
-        <string id="UP_hint_battle" text="家族超过等级上限时，被击倒的成员更容易死亡。" />
-        <string id="UP_min_fertility" text="最低生育力（%）" />
-        <string id="UP_risk_per_member" text="超出上限每人增加的风险（%）" />
-        <string id="UP_loss_per_child" text="每个子女减少的生育力（%）" />
+        <string id="UP_hint_clan" text="家族超过其等级上限时生育力下降：1 -（超出上限的成员 / 上限）。不会低于最小值，未生效时等于1。" />
+        <string id="UP_members_per_tier" text="惩罚开始前每个家族等级的成员数" />
+        <string id="UP_hint_members_per_tier" text="设定在规模惩罚开始前，每个家族等级允许的成员数。基础上限为4加上该值乘以家族等级。例如，4在等级2时的上限为12名成员。" />
+        <string id="UP_hint_mother" text="每有一名已出生的子女，生育力就会下降：1 -（子女数量 x 每名子女的损失），直到最小值。未生效时等于1。&#xA;&#xA;这是游戏规则，不是现实规律。" />
+        <string id="UP_hint_age" text="替换默认年龄曲线：18岁时为1.2，之后每年减少0.04；若生效，则为1.2 x 此曲线。生育力先保持满值，然后下降到45岁。" />
+        <string id="UP_hint_maternal" text="替换分娩中的死亡风险。35岁之后以及每次先前的分娩都会使其上升。" />
+        <string id="UP_hint_child" text="年幼子女的每年死亡风险，在超过等级上限的家族中更高。" />
+        <string id="UP_hint_battle" text="家族超过其等级上限时，受伤的家族成员更可能死亡。" />
+        <string id="UP_risk_per_member" text="超出上限的每名成员增加的风险（%）" />
+        <string id="UP_loss_per_child" text="每名子女损失的生育力（%）" />
         <string id="UP_decline_age" text="开始下降的年龄" />
         <string id="UP_fertility_35" text="35岁时的生育力（%）" />
         <string id="UP_fertility_45" text="45岁时的生育力（%）" />
         <string id="UP_base_risk" text="基础风险（%）" />
-        <string id="UP_risk_per_year" text="35岁后每年增加的风险（%）" />
-        <string id="UP_risk_per_birth" text="每次既往分娩增加的风险（%）" />
-        <string id="UP_yearly_risk" text="年度风险（%）" />
+        <string id="UP_risk_per_year" text="35岁之后每年增加的风险（%）" />
+        <string id="UP_risk_per_birth" text="每次先前分娩增加的风险（%）" />
+        <string id="UP_yearly_risk" text="每年风险（%）" />
         <string id="UP_child_max_age" text="受影响的最大年龄" />
-        <string id="UP_max_added_risk" text="最大附加风险（%）" />
+        <string id="UP_max_added_risk" text="增加风险的上限（%）" />
+        <string id="UP_min_fertility_clan" text="家族规模系数最小值（%）" />
+        <string id="UP_min_fertility_mother" text="子女系数最小值（%）" />
+        <string id="UP_hint_min_clan" text="设定家族规模系数的最小值，无论家族变得多大。例如，25表示系数不会低于0.25。100会关闭家族规模惩罚。" />
+        <string id="UP_hint_min_mother" text="设定母亲子女系数的最小值，无论她有多少子女。例如，25表示系数不会低于0.25。100会关闭子女惩罚。" />
+        <string id="UP_hint_loss_per_child" text="母亲每已有一名子女所失去的正常几率份额。例如：设为20时，两名子女会留下60%。" />
+        <string id="UP_hint_decline_age" text="在此年龄之前，生育力保持最大值，等于游戏中18岁时的数值。" />
+        <string id="UP_hint_fertility_35" text="35岁时剩余的最大生育力份额。从开始下降的年龄起稳步降低。" />
+        <string id="UP_hint_fertility_45" text="45岁时剩余的最大生育力份额。从35岁起稳步降低。" />
+        <string id="UP_group_miscarriage" text="战斗中流产" />
+        <string id="UP_hint_miscarriage" text="怀孕的家族成员在战斗中被击倒时失去孩子的几率。母亲自身是否存活遵循战斗死亡率规则。" />
+        <string id="UP_miscarriage_chance" text="流产几率（%）" />
+        <string id="UP_log_child_death" text="儿童死亡：{CHILD_NAME}在{AGE}岁时死亡" />
+        <string id="UP_log_miscarriage" text="{MOTHER_NAME}在战斗中被击倒后流产" />
     </strings>
 </base>
